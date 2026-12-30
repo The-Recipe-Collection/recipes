@@ -6,20 +6,20 @@ kb. 8 adag
 
 Csomópontok: kezdés | időtartam | befejezés, órában.
 
+A ragu és a besamel párhuzamosan készül: a besamel a ragu utolsó 0.5 órájában indul (szaggatott nyíl). A ragu ideje kóstolástól függ.
+
 ```mermaid
 flowchart LR
 	sofrito["sofrito<br/>0 | 3 | 3"]
-	ragu["ragu<br/>3 | 3 | 6"]
-	ragu_vege["ragu, utolsó 0.5h<br/>6 | 0.5 | 6.5"]
-	besamel["besamel<br/>6 | 0.5 | 6.5"]
-	osszeallitas["összeállítás<br/>6.5 | 0.5 | 7"]
-	sutes["sütés<br/>7 | 1-1.25 | 8-8.25"]
+	ragu["ragu<br/>3 | 3.5-4 | 6.5-7"]
+	besamel["besamel<br/>6-6.5 | 0.5 | 6.5-7"]
+	osszeallitas["összeállítás<br/>6.5-7 | 0.5 | 7-7.5"]
+	sutes["sütés<br/>7-7.5 | 1-1.25 | 8-8.75"]
 	lasagne(["lasagne"])
 
 	sofrito --> ragu
-	ragu --> ragu_vege
-	ragu --> besamel
-	ragu_vege --> osszeallitas
+	sofrito -. "ragu vége - 0.5h" .-> besamel
+	ragu --> osszeallitas
 	besamel --> osszeallitas
 	osszeallitas --> sutes
 	sutes --> lasagne
@@ -98,7 +98,7 @@ flowchart LR
 6. botmixerrel simára pépesíteni
 7. done
 
-### ragu, 3.5h
+### ragu, 3.5h-4h
 
 1. marhahús ledarál, apró lyukú, 1-1.5mm
 2. olívaolaj hevít

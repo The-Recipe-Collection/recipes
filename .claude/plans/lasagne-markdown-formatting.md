@@ -11,5 +11,10 @@
    finish). Split the ragu into 3h + 0.5h, so that the besamel runs parallel with its end.
 7. Convert the PERT chart from `dot` to a Mermaid flowchart, which GitHub renders.
 8. Fix the missing Hungarian accents and the misspelled words, outside the Mermaid block.
+9. Rework the PERT chart: merge the split ragu (step 6) into one 3.5h activity and draw the
+   besamel as a parallel branch. The besamel starts 3h after the ragu starts, i.e. in the
+   last 0.5h of the ragu; both finish at 6.5h. Total time is unchanged.
+10. The ragu takes 3.5-4h, depending on the tasting. Propagate the range through the chart
+    (besamel start 6-6.5h, total 8-8.75h) and update the ragu heading.
 
 Out of scope: wording, quantities, step order.
